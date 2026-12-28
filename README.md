@@ -31,7 +31,7 @@
 
 **Laptop Vitals Pro** is an ultra-fast, zero-bloat system health and hardware diagnostics tool engineered specifically for Windows laptops and workstations.
 
-Packaging real-time hardware introspection, event-log-derived screen time analytics, battery degradation forensics, NVMe SMART telemetry, Wi-Fi security audits, installed programs and security risk detection, full responsive 104-key keyboard & 50/50 mouse and trackpad hardware testing, and junk cleaning into a single ~401 KB portable binary, Laptop Vitals Pro runs instantly on vanilla Windows without requiring any runtimes, installers, or third-party packages.
+Packaging real-time hardware introspection, event-log-derived screen time analytics, battery degradation forensics, NVMe SMART telemetry, Wi-Fi security audits, installed programs and security risk detection, full responsive 104-key keyboard & 50/50 mouse and trackpad hardware testing, and junk cleaning into a single ~497 KB portable binary, Laptop Vitals Pro runs instantly on vanilla Windows without requiring any runtimes, installers, or third-party packages.
 
 <br/>
 
@@ -65,7 +65,7 @@ Verify binary integrity in Windows PowerShell:
 
 ```powershell
 Get-FileHash release\LaptopVitals-v1.4.0.exe
-# SHA-256: 103B0BD47653BB4DA25E315CAEB4F47BBC15670BC5A2BF274355EB5CC583F34C
+# SHA-256: AB87590B521AD4E475D225971B162233EBD4509A48B284B4F0DA0FFEB318A649
 ```
 
 <br/>
