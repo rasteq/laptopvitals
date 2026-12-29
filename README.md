@@ -65,8 +65,11 @@ Verify binary integrity in Windows PowerShell:
 
 ```powershell
 Get-FileHash release\LaptopVitals-v1.4.0.exe
-# SHA-256: 72B010BE9700A796925AF6BA421C76D175DA2307AC9BC89780FFCC53ABE9E465
+# SHA-256: EAC171FFA7355377F62B5AFE48128A5A229C491172769A69762CABA675B9958F
 ```
+
+> **Windows SmartScreen / "Unknown Publisher"?**  
+> This utility does not yet carry a paid EV/OV code-signing certificate, so Windows may show a standard *Unknown publisher* notice on first launch. The app runs strictly offline on localhost (`127.0.0.1`) with zero tracking or hidden network requests. Verify the SHA-256 hash above matches your download, then click **More info → Run anyway** to launch.
 
 <br/>
 
